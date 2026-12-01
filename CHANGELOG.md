@@ -1,5 +1,12 @@
 CHANGELOG
 =========
+v1.1.5 (December 10, 2026)
+------
+* The action now honors analysis_timeout_minutes when waiting for analysis to complete.
+* Fixed false zero-issue results after SAST scan timeouts.
+* The action now renews expired AppScan sessions while waiting for scans to complete.
+* SAST and SCA rescans now apply scan_name to the existing scan.
+
 v1.1.4 (November 04, 2026)
 ------
 * Includes security fixes.
