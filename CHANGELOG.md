@@ -1,6 +1,6 @@
 CHANGELOG
 =========
-v1.1.5 (December 10, 2026)
+v1.1.5 (December 07, 2026)
 ------
 * The action now honors analysis_timeout_minutes when waiting for analysis to complete.
 * Fixed false zero-issue results after SAST scan timeouts.
